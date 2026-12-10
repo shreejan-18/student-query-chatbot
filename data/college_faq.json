@@ -1,0 +1,88 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["Hi", "Hello", "Hey", "Good morning", "Good afternoon", "Is anyone there?"],
+      "responses": [
+        "Hello! I am the College Query Assistant. Ask me about admissions, courses, fees, internships, or placements."
+      ]
+    },
+    {
+      "tag": "admissions",
+      "patterns": [
+        "How do I apply for admission?",
+        "What is the admission process?",
+        "When do admissions open?",
+        "What are the eligibility criteria for admission?",
+        "Documents required for admission",
+        "Entrance exam requirements"
+      ],
+      "responses": [
+        "Admissions open annually in May. You can apply online via the official college portal with your 10th/12th mark sheets, ID proof, and entrance exam scorecard (JEE/CET/Merit-based depending on the program)."
+      ]
+    },
+    {
+      "tag": "courses",
+      "patterns": [
+        "What courses do you offer?",
+        "List of undergraduate programs",
+        "Do you have computer science or AI engineering?",
+        "Tell me about B.Tech and MBA courses",
+        "Duration of degree programs",
+        "Available branches and departments"
+      ],
+      "responses": [
+        "We offer 4-year B.Tech programs (CSE, AI & Data Science, ECE, Mechanical, Civil), 3-year B.Sc/BBA/BCA degrees, and 2-year M.Tech and MBA postgraduate programs."
+      ]
+    },
+    {
+      "tag": "fees",
+      "patterns": [
+        "What is the fee structure?",
+        "How much is the tuition fee per year?",
+        "Are scholarships available?",
+        "Hostel and transport fees",
+        "Can I pay fees in installments?",
+        "Total cost of B.Tech course"
+      ],
+      "responses": [
+        "Annual tuition fees range from ₹85,000 for UG programs to ₹1,40,000 for B.Tech/MBA. Merit-cum-means scholarships (up to 50% waiver) and semester-wise installment options are available."
+      ]
+    },
+    {
+      "tag": "internships",
+      "patterns": [
+        "Does the college provide internships?",
+        "When do internships start?",
+        "Are internships mandatory?",
+        "How to apply for summer internships?",
+        "Do students get paid internships?",
+        "Industry tie-ups for internships"
+      ],
+      "responses": [
+        "Yes! A 6-to-8-week summer internship is mandatory after the 6th semester. Our Industry Relations Cell connects students with partner tech and core companies, with stipends averaging ₹10,000–₹25,000/month."
+      ]
+    },
+    {
+      "tag": "placements",
+      "patterns": [
+        "How are college placements?",
+        "What is the highest and average package?",
+        "Which companies visit for campus recruitment?",
+        "Placement percentage of the college",
+        "Does the placement cell offer interview training?",
+        "Top recruiters"
+      ],
+      "responses": [
+        "Our placement rate is ~92%. The average package is 6.8 LPA and the highest package is 24 LPA. Top recruiters include TCS, Infosys, Accenture, Cognizant, Bosch, and Deloitte, supported by aptitude and mock-interview bootcamps."
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["Bye", "Goodbye", "See you later", "Thanks for the help", "Thank you"],
+      "responses": [
+        "You're welcome! Reach out anytime if you have more questions. Best of luck!"
+      ]
+    }
+  ]
+}
